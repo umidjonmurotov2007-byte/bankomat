@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI',sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg,#26272a,#0f172a,#020617);    font-family: sans-serif;
+}
+
+.box {
+   background: rgba(255,255,255,0.08);   
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);}
+
+table {
+    border-spacing: 15px; 
+}
+
+td {
+    width:75px;
+    height:60px;
+    border-radius:8px;
+    text-align:center;
+    align-items: center;
+    vertical-align:middle;
+    font-size:24px;
+    font-weight:600;
+    color:#e2e8f0;
+    background: rgba(255,255,255,0.12);
+    cursor:pointer;
+    transition:0.2s;
+    border: 2.5px rgb(176, 170, 170) solid;
+    box-shadow:
+        inset 0 0 10px rgba(255,255,255,0.05),
+        0 5px 15px rgba(0,0,0,0.5);
+
+}
+.del{
+    background-color: red;
+    border: none;
+}
+
+td:hover {
+    background-color: #e0e0e0;
+}
+
+#pass_display {
+    width: 100%;
+    height: 50px;
+    font-size: 20px;
+    text-align: right;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: #fafafa;
+}
+
+#pass_input {
+    width: 100%;
+    height: 65px; 
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    background: rgba(255,255,255,0.12);
+    color:#e2e8f0;
+    font-size: 26px;
+    text-align: right;
+    padding-right: 15px;
+    letter-spacing: 5px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.4);
+    text-align: right; 
+}
+
+td:hover{
+    transform: translateY(-4px);
+    background: rgba(255,255,255,0.18);
+}
+
+
+td:active{
+    transform: scale(0.92);
+}
+button {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-clear{
+    color: #ea580c;
+    /* box-shadow: 0 0 15px rgba(249,115,22,0.6); */
+    border-radius: 5px;
+    padding: 0 15px 0 15px;
+}
+
+
+.btn-enter{
+    color: #16a34a;
+    /* box-shadow: 0 0 15px rgba(34,197,94,0.7); */
+        border-radius: 5px;
+
+}
+
+.btn-enter:hover{
+    box-shadow: 0 0 10px rgba(34,197,94,1);
+}
+
+.btn-clear:hover{
+    box-shadow: 0 0 10px rgba(249,115,22,1);
+}
+.btn-cancel{
+    color: yellow;
+}
+.btn-cancel:hover{
+        box-shadow: 0 0 10px yellow;
+
+}
